@@ -20,5 +20,6 @@ You may need to install this yourself or update the version already in your Ardu
 The Betweener library also depends on the Arduino library, the SPI library and the Bounce2 library, all included in the Teensy installation.
 
 How to install the Betweener library:
-In Arduino, open the Library Manager from the main menu bar by clicking “Sketch->Include Library->Open Library Manager”. Type “Betweener” into the search bar in the upper right hand corner. It will likely be the only library left on the list. Select it and click the install button.
+In Arduino, open the Library Manager from the main menu bar by clicking “Sketch->Include Library->Manage Libraries”. Type “Betweener” into the search bar in the upper right hand corner. It will likely be the only library left on the list. Select it and click the install button.
+
 
