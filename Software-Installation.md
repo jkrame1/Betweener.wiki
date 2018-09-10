@@ -26,5 +26,48 @@ How to install the Betweener library:
 Click “Clone or Download” and select “Download ZIP” from the menu.
 Unzip the folder, change the name to “Betweener” and move all of the contents to the following location on a Mac: //Users/[user]/Documents/Arduino/libraries
 
+How to use:
+
+Include the Betweener library in your sketch:               #include <Betweener.h>
+Make a Betweener object, “b”, at the top of the sketch:     Betweener b;
+Call the begin() method for "b" in your setup function:     b.begin();
+
+Now you are ready to use the Betweener library to specify what the Betweener should do in the main loop.  As a simple example, you might read the knob values on the Betweener and output those (scaled) to the CV outputs:
+
+`/*`
+
+   `This code reads the Betweener Knobs and sends`
+   `corresponding scaled CV out`
+
+`*/`
+
+
+`//include the Betweener library`
+`#include <Betweener.h>`
+
+`//make a Betweener object. anytime you want to talk to the Betweener`
+`//using the library, you will start by using the name "b."`
+`Betweener b;`
+
+`void setup() {`
+  `//the Betweener begin function is necessary before it will do anything`
+  `b.begin();`
+
+`}`
+
+`void loop() {`
+
+  `//these lines read each knob, scale the value, and write a CV`
+  `b.writeCVOut(1, b.readKnobCV(1));`
+  `b.writeCVOut(2, b.readKnobCV(2));`
+  `b.writeCVOut(3, b.readKnobCV(3));`
+  `b.writeCVOut(4, b.readKnobCV(4));`
+
+  `delay(10);`
+
+`}`
+
+****NOTE: Because the Betweener library uses USB midi, you need to must set up the Arduino IDE to expect USB MIDI even if you don’t use it in your sketch. To do this, you simply go to the main menu bar in Arduino and select Tools->USB Type->[any that includes MIDI]. I usually select “Serial + MIDI” If you do not see this option on the menu, make sure that you have selected “Teensy 3.1/3.2 from the Tools->Board menu. 
+
 
 
