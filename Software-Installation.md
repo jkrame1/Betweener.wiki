@@ -2,10 +2,11 @@ Download Teensyduino and a supported version of the Arduino IDE following the st
 https://www.pjrc.com/teensy/td_download.html
 
 The basic steps to install Teensyduino on a Mac:
-Download and install the latest version of Arduino (up to 1.8.5) from Arduino.cc
-Move the Arduino application to a known location (the Applications folder on a Mac is an ideal location)
-Open the Arduino application and close it again. (you must do this before installing Teensy)
-Download Teensy
+1. Download and install the latest version of Arduino (up to 1.8.5) from Arduino.cc
+2. Move the Arduino application to a known location (the Applications folder on a Mac is an ideal location)
+3. Open the Arduino application and close it again. (you must do this before installing Teensy)
+4. Download Teensyduino
+5. Run the Teensyduino installer. It will ask you to select the instance of Arduino that you just moved to your Applications folder. It will modify that application and add all of the Teensy-related information there.
 
 Library dependencies:
 
@@ -21,6 +22,9 @@ You may need to install this yourself or update the version already in your Ardu
 The Betweener library also depends on the Arduino library, the SPI library and the Bounce2 library, all included in the Teensy installation.
 
 How to install the Betweener library:
-In Arduino, open the Library Manager from the main menu bar by clicking “Sketch->Include Library->Manage Libraries”. Type “Betweener” into the search bar in the upper right hand corner. It will likely be the only library left on the list. Select it and click the install button.
+
+Click “Clone or Download” and select “Download ZIP” from the menu.
+Unzip the folder, change the name to “Betweener” and move all of the contents to the following location on a Mac: //Users/[user]/Documents/Arduino/libraries
+
 
 
