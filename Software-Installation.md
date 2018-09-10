@@ -9,10 +9,11 @@ Download Teensy
 
 Library dependencies:
 
-Arduino MIDI library by FortySevenEffects:  https://github.com/FortySevenEffects/arduino_midi_library
+1. Arduino MIDI library by FortySevenEffects:  https://github.com/FortySevenEffects/arduino_midi_library
     This Library is required only if you intend to operate the Betweener with DIN MIDI I/O. 
     You will most likely need to install this yourself if you intend to use it.  
-ResponsiveAnalogRead by dxinteractive, version 1.2 or later:  
+
+2. ResponsiveAnalogRead by dxinteractive, version 1.2 or later:  
 https://github.com/dxinteractive/ResponsiveAnalogRead
 This library is used by the Betweener library for smoothing knob readings. 
 You may need to install this yourself or update the version already in your Arduino installation.  
