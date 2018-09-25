@@ -5,9 +5,16 @@
 3. Open the Arduino application and close it again. (you must do this before installing Teensy)
 4. Download [Teensyduino](https://www.pjrc.com/teensy/td_download.html)
 5. Run the Teensyduino installer. It will ask you to select the instance of Arduino that you just moved to your Applications folder. It will modify that application and add all of the Teensy-related information there.
+6. Quit the Teensyduino installer and open Arduino.
+
+# How to install the Betweener library:
+
+On the main page of the Betweener [repository](https://github.com/jkrame1/Betweener), click “Clone or Download” and select “Download ZIP” from the menu.
+Unzip the folder, change the name to “Betweener” (removing the "-master" and move all of the contents to the following location on a Mac: //Users/[user]/Documents/Arduino/libraries
 
 # Library dependencies:
-
+Follow the same procedure to install these custom libraries as you used for the Betweener installation:
+ 
 1. Arduino MIDI library by FortySevenEffects:  https://github.com/FortySevenEffects/arduino_midi_library
     This Library is required only if you intend to operate the Betweener with DIN MIDI I/O. 
     You will most likely need to install this yourself if you intend to use it.  
@@ -18,11 +25,6 @@
     You may need to install this yourself or update the version already in your Arduino installation.  
 
 The Betweener library also depends on the Arduino library, the SPI library and the Bounce2 library, which are all included in the Arduino and Teensy installations.
-
-# How to install the Betweener library:
-
-On the main page of the Betweener repository, click “Clone or Download” and select “Download ZIP” from the menu.
-Unzip the folder, change the name to “Betweener” and move all of the contents to the following location on a Mac: //Users/[user]/Documents/Arduino/libraries
 
 # How to use:
 
