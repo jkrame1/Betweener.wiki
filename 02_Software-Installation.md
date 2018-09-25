@@ -1,11 +1,9 @@
-Download Teensyduino and a supported version of the Arduino IDE following the steps here:
-
 
 # The basic steps to install Teensyduino on a Mac:
 1. Download and install the latest version of Arduino (up to 1.8.5) from Arduino.cc
 2. Move the Arduino application to a known location (the Applications folder on a Mac is an ideal location)
 3. Open the Arduino application and close it again. (you must do this before installing Teensy)
-4. Download Teensyduino [Teensyduino download and instructions](https://www.pjrc.com/teensy/td_download.html)
+4. Download[Teensyduino](https://www.pjrc.com/teensy/td_download.html)
 5. Run the Teensyduino installer. It will ask you to select the instance of Arduino that you just moved to your Applications folder. It will modify that application and add all of the Teensy-related information there.
 
 # Library dependencies:
