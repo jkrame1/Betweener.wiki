@@ -1,7 +1,7 @@
 # Welcome to the Betweener wiki!
 
 In this area you will find all the instructions needed to get started building and programming your own Betweener module. 
-
+![Betweener Panel](https://github.com/jkrame1/Betweener/blob/master/hardware_design/Betweener%20Build%20Images/Betweener-75.jpg)![USB Detail](https://github.com/jkrame1/Betweener/blob/master/hardware_design/Betweener%20Build%20Images/Betweener-59.jpg)
 This device is intended to be very flexible and DIY-friendly, relatively inexpensive, natively compact, and super fun. If there are features you wish it had, it is likely that you can add those features yourself via hardware and software solutions.
 
 ### In this repo you will find resources provided to help you get started making and hacking this device. These include:
