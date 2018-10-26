@@ -81,5 +81,5 @@ Now you are ready to use the Betweener library to specify what the Betweener sho
 ***
 
 
-### ****NOTE: Because the Betweener library uses USB midi, you need to must set up the Arduino IDE to expect USB MIDI even if you don’t use it in your sketch. To do this, you simply go to the main menu bar in Arduino and select Tools->USB Type->[any that includes MIDI]. I usually select “Serial + MIDI”. If you do not see this option on the menu, make sure that you have selected “Teensy 3.1/3.2 from the Tools->Board menu. 
+### ****NOTE: Because the Betweener library uses USB midi, you must set up the Arduino IDE to expect USB MIDI even if you don’t use it in your sketch. To do this, you simply go to the main menu bar in Arduino and select Tools->USB Type->[any that includes MIDI]. I usually select “Serial + MIDI”. If you do not see this option on the menu, make sure that you have selected “Teensy 3.1/3.2 from the Tools->Board menu. 
 
