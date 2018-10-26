@@ -1,5 +1,5 @@
 # Betweener Desktop Enclosure with DIN MIDI I/O Breakout
-![Desktop Box](https://raw.githubusercontent.com/jkrame1/Betweener/master/hardware_design/Build%20Images%20V1/Desktop%20Enclosure/IMG_6548%20(1).jpg)
+![USB-Powered Desktop Enclosure](https://github.com/jkrame1/SAIC-Converter/blob/master/Hardware/Build%20Images%20V1/Desktop%20Enclosure/Betweener%20Desktop.jpg)
 
 This Betweener is powered by its USB connector in the back. Even though the device was designed with the compact form of an 8HP Eurorack module in mind, it can be easily re-housed to whatever form factor is appropriate for the user. This laser-cut desktop enclosure has enough space to accommodate the Teensy Audio Shield with its line-level stereo I/O already accounted for with holes in the back. 
 
