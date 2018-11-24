@@ -1,4 +1,4 @@
-Detailed build instructions can be seen here: https://docs.google.com/presentation/d/e/2PACX-1vRJZlm1W9n5ROEe85y1B6tufd0i13EpQbyYHwo_43gf1foAiNtmXqpZV2jfDAeOjT3cmtJ8ueAtpEAg/pub?start=false&loop=false&delayms=60000
+Detailed build instructions can be seen here: https://github.com/jkrame1/Betweener/blob/master/hardware_design/Building%20a%20Betweener.pdf
 
 Updated Build images can be found here: https://github.com/jkrame1/Betweener/tree/master/hardware_design/Betweener%20Build%20Images
 
