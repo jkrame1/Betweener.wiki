@@ -6,6 +6,8 @@ The Betweener is an affordable, DIY module (Eurorack-compatible) for use in synt
 
 The Betweener is envisioned as a programmable platform that expands control capabilities for modular synthesis and MIDI-capable instrument systems and DAWs.  Typically it would not be used as an instrument on its own, but would sit “between” other devices, mediating control messages, converting signals from one format to another, or providing a central “brain” for a complex system.  However, because it is based around the Teensy (retaining the ability to use the associated Teensy Audio Shield), the possible applications are virtually limitless.  
 
+For questions, answers, and comments about things relating to the Betweener please see the [forum](https://groups.google.com/forum/#!forum/betweener) at [https://groups.google.com/forum/#!forum/betweener](https://groups.google.com/forum/#!forum/betweener)
+
 ### For example, the Betweener can be used to:
 - Translate MIDI CC signals (e.g. from a foot pedal) into CV outputs from 0 to 5 volts
 - Use external triggers to trigger custom-programmed MIDI note sequences
