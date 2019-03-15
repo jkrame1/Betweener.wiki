@@ -29,3 +29,6 @@
 
 ## Write CV Outputs
 **writeCVOut(int channel, int value);** Writes a voltage in the range of 0v - 5v on the selected CV output. Value is a 12-bit number in the range of 0 - 4095.
+
+## Data Member Names
+**currentCV1, currentCV2, currentCV3, currentCV4
